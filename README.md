@@ -3,21 +3,17 @@
 This project implements a fact-checking system for the FoKG task, evaluated using the GERBIL benchmarking platform.  
 The system combines knowledge graph verification using DBpedia with a supervised machine learning model.
 
----
+
 
 ## Project Structure
 
-fact_checker_fokg/
-│
-├── scripts/
-│ └── fact_checker.py
-│
-├── train.nt
-├── test.nt
-├── requirements.txt
-├── .gitignore
-└── README.md
-
+```fact_checker_fokg/
+├─ scripts/
+│ └─ fact_checker.py
+├─ README.md
+├─ requirements.txt
+└─ .gitignore
+```
 ---
 
 ## Approach
@@ -43,21 +39,28 @@ The system follows a hybrid pipeline:
    - Generates truth confidence scores in the range `[0, 1]`.
    - Outputs results in RDF format (`.ttl`) compatible with GERBIL.
 
+
 ---
 
 ## Installation
 
-Create and activate a Python environment (e.g., Conda or venv), then install dependencies:
+1. Clone the repository
+
+```bash
+git clone https://github.com/JahanaJabbar/Fact-Checker-FOKG.git
+cd Fact-Checker-FOKG
+```
+2. Create and activate a Python environment (e.g., Conda or venv), then install dependencies:
 
 ```bash
 pip install -r requirements.txt
-
+```
 ---
 ## Execution
-
-Run the fact checker from the project root directory:
+Run the fact checker using:
+```bash
 python scripts/fact_checker.py
-
+```
 This will:
 -Train the model using train.nt
 -Predict confidence scores for facts in test.nt
@@ -65,7 +68,7 @@ This will:
 
 ---
 
-### GERBIL Evaluation
+## GERBIL Evaluation
 
 1. Go to [GERBIL Fact Checking Configuration](http://gerbil-kbc.aksw.org/gerbil/config)
 2. Choose **Fact Checking** as the experiment type
