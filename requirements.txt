@@ -1,0 +1,6 @@
+rdflib
+pandas
+numpy
+SPARQLWrapper
+scikit-learn
+tqdm
